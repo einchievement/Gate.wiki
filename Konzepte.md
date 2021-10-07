@@ -33,6 +33,19 @@ Beispiel: [PORTAL | Full Gameplay Walkthrough | No Commentary](https://youtu.be/
 * Beim Zurückreisen muss kein Portal mehr vorhanden sein
 * Portalplatzierung nach Einfärbung
 
+![The basic concept of portal and time manipulation mechanics.](https://github.com/einchieved/Gate/blob/master/Wiki-Images/concept_1_mechanics.png)
+
+![A first ides for a layout of a level.](https://github.com/einchieved/Gate/blob/master/Wiki-Images/concept_1_level_idea.png)
+
+* Blaues Rechteck = Fläche für Portal von Spieler 1
+* Grünes Rechteck = Fläche für Portal von Spieler 2
+* Roter Strich = blockierende Wand
+* Rote Straffur = nicht betretbare Fläche
+* Kreis = Portal
+* Pfeil =Bewegung via Portal
+* Gestrichelter Pfeil = Zeitreise
+* Lila = Ein-/Ausgang des Levels
+
 # 2. Konzept
 * Spieler Eins -> beide Portale
 * Spieler Zwei -> Zeitmanipulation
@@ -43,3 +56,11 @@ Beispiel: [PORTAL | Full Gameplay Walkthrough | No Commentary](https://youtu.be/
 * Person 2 – Portal-Gun
 
 … können nur in speziellen Raum getauscht werden, da im Level selbst, das zu unvorhergesehenen Tauschverhalten führen kann
+
+Beschränkte Rewindzeit (Performancegründe) plus Aufzeichnung nur während bei Bewegung.
+
+![A level idea where a cube musst pass through several walls and two ways to accelerate the cube.](https://github.com/einchieved/Gate/blob/master/Wiki-Images/concept_2_level_idea.png)
+
+![Basic functionality of the rewind power. Everything that happend before the last 60 seconds is discarded, as well as everything that has been rewound.](https://github.com/einchieved/Gate/blob/master/Wiki-Images/rewind_concept.png)
+
+Größtes Problem: Funktionierende Level erstellen.

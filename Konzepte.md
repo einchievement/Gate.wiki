@@ -11,9 +11,9 @@ Beispiel: [PORTAL | Full Gameplay Walkthrough | No Commentary](https://youtu.be/
 * Items (Geschwindigkeit, Bouncing), wie die Flüssigkeiten in Portal 2
 
 ### Zeit-Manipulation
-**Option 1: Rewind** -> Example: [Braid](https://youtu.be/4n2m_j0Kh5k?t=185)
+**Option 1: Rewind** -> Example: [first level of Braid](https://youtu.be/4n2m_j0Kh5k?t=185) by Northernlion
 
-**Option 2: Freeze** -> Example: [Zelda - Breath of the Wild - Mirro Shaz Shrine](https://youtu.be/nrOYDPMw12I?t=6860)
+**Option 2: Freeze** -> Example: [Zelda - Breath of the Wild - Mirro Shaz Shrine](https://youtu.be/nrOYDPMw12I?t=6860) by AFGuidesHD
 
 **Option 3: Fast Forward**
 * Wachstumsbeschleunigung

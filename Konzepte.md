@@ -1,4 +1,4 @@
-# Grundlegend Ideen
+# Grundlegende Ideen
 ### Coop
 * Online
 * Splitscreen, damit man sieht was der Andere macht (wenn noch Zeit ist)
@@ -55,7 +55,7 @@ Beispiel: [PORTAL | Full Gameplay Walkthrough | No Commentary](https://youtu.be/
 * Person 1 – Zeitmanipulationswerkzeug
 * Person 2 – Portal-Gun
 
-… können nur in speziellen Raum getauscht werden, da im Level selbst, das zu unvorhergesehenen Tauschverhalten führen kann
+… können nur in speziellen Raum getauscht werden, da im Level selbst, das zum zu einfachen lösen führen könnte
 
 Beschränkte Rewindzeit (Performancegründe) plus Aufzeichnung nur während bei Bewegung.
 

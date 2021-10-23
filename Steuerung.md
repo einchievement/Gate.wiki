@@ -19,12 +19,17 @@ rechte Maustaste | orangenes Portal platzieren
 
 Taste | Aktion
 ------|-------
-Q | Create Cube
-Y | Create Sphere
+1 | Create Cube
+2 | Create Sphere
 
 # Zeitmanipulation
 
 Taste | Aktion
 ------|-------
-L | Rewind Player
-E | Rewind Objekt
+Q | Rewind Player
+W | End Player Rewind
+Mouse Left + E | Rewind Selected Object
+Mouse Right + E | Rewind all objects within layer of selected Object
+Mouse Middle + E | Rewind all objects
+T | Freeze Rewind
+Tab | Unselect Objects

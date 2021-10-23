@@ -31,5 +31,6 @@ W | End Player Rewind
 Mouse Left + E | Rewind Selected Object
 Mouse Right + E | Rewind all objects within layer of selected Object
 Mouse Middle + E | Rewind all objects
-T | Freeze Rewind
+R | Freeze Rewind
+T | End Object Rewind
 Tab | Unselect Objects

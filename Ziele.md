@@ -12,8 +12,9 @@
 
 - Time Freeze Zelda Style (Stase)
 - Objekte aufheben
+- Level
 
 # Could Have
 
-- Level
+- Hub wo die Spieler ihre Fähigkeit auswählen, bevor sie in ein Level gehen
 - Character Animation

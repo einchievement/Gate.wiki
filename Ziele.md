@@ -1,16 +1,16 @@
 # Must Have
 
-- Rewind
-- Time Freeze
-- Object behält Geschwindigkeit beim durschreiten der Portale
-- durch Portale schauen
+- Rewind ✔
+- Time Freeze ✔
+- Object behält Geschwindigkeit beim durschreiten der Portale ✔
+- durch Portale schauen ✔
 - weicher Übergang beim durchlaufen der Portale
 - nicht nur der Player kann durch Portale
 - Networking
 
 # Should Have
 
-- Time Freeze Zelda Style (Stase)
+- Time Freeze Zelda Style (Stase) ✔
 - Objekte aufheben
 - Level
 

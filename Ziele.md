@@ -10,7 +10,7 @@
 
 # Should Have
 
-- Time Freeze Zelda Style (Stase) ✔
+- Time Freeze Zelda Style (Stase, also Krafteinwirkung wird im statischen Objekt gespeichert und beim Beenden des Freeze abgegeben) ✔
 - Objekte aufheben
 - Level
 

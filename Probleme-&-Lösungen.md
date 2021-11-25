@@ -5,3 +5,5 @@ Collision Force: https://answers.unity.com/questions/486771/get-force-applied-on
 Vector3.SignedAngle - Komischer Winkel: https://forum.unity.com/threads/is-vector3-signedangle-working-as-intended.694105/
 
 Assign Render Texture via Script: https://www.youtube.com/watch?v=PkGjYig8avo
+
+Lock Cursor: https://docs.unity3d.com/ScriptReference/Cursor-lockState.html

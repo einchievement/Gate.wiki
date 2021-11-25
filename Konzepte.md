@@ -7,7 +7,7 @@
 Beispiel: [PORTAL | Full Gameplay Walkthrough | No Commentary](https://youtu.be/wA82CD9YFG0?t=871) by giedmich
 * Momentum behalten
 * Portale für eigene weitere Bewegung oder Bewegung von Objekten
-* Schalter für Türen * Items for higher speed or bouncing (like fluids in Portal 2)
+* Schalter für Türen
 * Items (Geschwindigkeit, Bouncing), wie die Flüssigkeiten in Portal 2
 
 ### Zeit-Manipulation

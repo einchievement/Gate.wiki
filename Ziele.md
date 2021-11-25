@@ -18,3 +18,4 @@
 
 - Hub wo die Spieler ihre Fähigkeit auswählen, bevor sie in ein Level gehen
 - Character Animation
+- Bewegende Objekte 

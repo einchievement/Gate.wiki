@@ -24,3 +24,4 @@
 - Schalter für Türen
 - Flüssigkeiten mit besonderen Fähigkeiten (höhere Geschwindigkeit, Bouncing)
 - Alterung durch Zeitmanipulation
+- Sound Effekte

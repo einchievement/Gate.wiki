@@ -4,7 +4,7 @@
 - Time Freeze ✔
 - Object behält Geschwindigkeit beim durschreiten der Portale ✔
 - durch Portale schauen ✔
-- weicher Übergang beim durchlaufen der Portale
+- weicher Übergang beim durchlaufen der Portale ✔
 - nicht nur der Player kann durch Portale
 - Networking
 

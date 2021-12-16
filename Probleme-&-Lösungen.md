@@ -6,4 +6,6 @@ Vector3.SignedAngle - Komischer Winkel: https://forum.unity.com/threads/is-vecto
 
 Assign Render Texture via Script: https://www.youtube.com/watch?v=PkGjYig8avo (Fully Functional Portals in Unity URP)
 
+Relative Position zu einem anderen Objekt: https://answers.unity.com/questions/346671/relative-position-1.html
+
 Lock Cursor: https://docs.unity3d.com/ScriptReference/Cursor-lockState.html

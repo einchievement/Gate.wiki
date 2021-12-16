@@ -7,12 +7,12 @@
 - weicher Übergang beim durchlaufen der Portale ✔
 - nicht nur der Player kann durch Portale
 - Networking
+- Level
 
 # Should Have
 
 - Time Freeze Zelda Style (Stase, also Krafteinwirkung wird im statischen Objekt gespeichert und beim Beenden des Freeze abgegeben) ✔
 - Objekte aufheben ✔
-- Level
 
 # Could Have
 

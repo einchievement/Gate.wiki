@@ -6,8 +6,8 @@
 - durch Portale schauen ✔
 - weicher Übergang beim durchlaufen der Portale ✔
 - nicht nur der Player kann durch Portale
-- Networking
-- Level
+- Networking ✔
+- Level (✔)
 
 # Should Have
 
@@ -18,10 +18,10 @@
 
 - Hub wo die Spieler ihre Fähigkeit auswählen, bevor sie in ein Level gehen
 - Character Animation
-- Bewegende Objekte, die der Spieler innerhalb des Levels zur Fortbewegung nutzen kann, um das Level Ziel zu erreichen
+- Bewegende Objekte, die der Spieler innerhalb des Levels zur Fortbewegung nutzen kann, um das Level Ziel zu erreichen ✔
 - Spielstand sichern
 - Split Screen Ansicht
-- Schalter für Türen
+- Schalter zum nächsten Level ✔ 
 - Flüssigkeiten mit besonderen Fähigkeiten (höhere Geschwindigkeit, Bouncing)
 - Alterung durch Zeitmanipulation
 - Sound Effekte

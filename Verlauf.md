@@ -1,0 +1,33 @@
+# Portale
+
+# Zeitmanipulation
+
+Für die Zeitmanipulation war ein komplexes Framework nötig. Dieses umfasste mehrer Aufgaben. Zunächst war es nötig Objekte zu erkennen. Dabei bauten wir eine Variation unterschiedlicher Objekte, um die Manipulierung auch auf Objekte innerhalb einzelner Layer durchzuführen. Dieses Feature ging zunächst auch auf die Flyer anzuwenden (wie in der erstes Präsentation gezeigt), aufgrund fehlender Verwendungszwecke, haben wir dies später aber nicht genutzt (auskommentiert). Zur Erkennung von Objekten einer speziellen Art nutzten wird dann mehrer Möglichkeiten. Dieses Feature umfasste das Erkennen einzelner Objekte, einer Gruppe von Objekte oder aller Objekte. Durch einen Tastendruck nahm man dann die Objekte wieder aus dem Fokus.
+
+## Rewind
+
+Beinhaltet die Hauptfunktionaltiät. Rewind bezeichnet dabei den rückwärtigen Ablauf der Zustände der letzten Minute. Bei diesem Feature bereitet das Networking einige Probleme, da trotz Vorhandensein aller nötigen Komponenten von Photon, der Rewind nicht zufriedenstellend für beide Player sichtbar war. Durch einen RPC, der nochmals alle nötigen Infos des Rigidbodys beinhaltete konnte das Problem gelöst werden. Das Nachvollziehen und die Ermittlung der resultieren Lösung hat dabei etwas Zeit in Anspruch genommen.
+
+## Freeze
+
+
+
+# Level
+
+Der Aufbau der Level erfolgte in drei Schritten. Zunächst mussten wir uns überlegen, wie wir das Level überhaupt aufbauen wollen. Im Anschluss erfolgte die Umsetzung und dann passten wir noch das Aussehen an.
+
+## Ideenfindung
+
+Beim Finden neuer Ideen, mussten wir auf eine sinnvolle Umsetzung achten. Es sollten keine einfachen Lösungen geben, die das Level weniger komplex machen sollten. Gleichzeitig mussten beide Player involviert werden, indem die Kräfte der einzelnen Spieler sinnvoll genutzt wurden. 
+
+## Levelumsetzung
+
+Die Umsetzung der Level bedurfte kleinerer und größerer Anpassung. Im Rahmen des Levelaufbaus war die Betrachtung spezieller Sznarien notwendig. Der Spieler sollte nach einem Fall in unzulässige Gebiete an einem festgelegten Ort wieder respawnen, damit dieser einen erneuten Versuch starten konnte. Gleiches gilt für den Companion Cube. Auf Grund multipler Level und der Zusammenspiel zweier Charaktere über das Netzwerk erschien dies komplexer als zunächst gedacht, konnte aber nach dem Ausprobieren einiger Ideen umgesetzt werden. Zum Bewegen der Plattform musste wir uns erneut mit dem anfügen von Animationen an Objekte befassen. Es galt auch herauszufinden, wie ein geschlossen Raum gut ausgeleuchtet werden kann.
+
+## Leveldesign
+
+Zum Leveldesign nutzten wir einige, im Asset Store verfügbare, Assets. Wasser und Lava bilden dabei Flächen ab, die vermieden werden sollten, betreten zu werden. Die Wände erhielten einen Naturstein-Look. Ebenso, das Zielfeld und der Companion Cube sowie weitere Plattformen und Trennwände. Dabei erfolgten Anpassungen an den genutzten Materialien, je nach Notwendigkeit.  
+
+
+## Äußere Umstände
+

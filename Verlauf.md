@@ -13,11 +13,17 @@ Beinhaltet die Hauptfunktionaltiät. Rewind bezeichnet dabei den rückwärtigen 
 Das Objekt wird im derzeit bestehenden Zustand angehalten, unabhängig ob es sich in der Luft befindet oder am Boden liegt. Alle Krafteinwirkung auf das eingefrorene Objekt werden gesichert und aufsummiert (nach dem Vorbild von Legend of Zelda). Nach Aufhebung des eingesetzten Freeze beeinflusst die eingewirkte Kraft das Objekt so, als hätte es die ganze Einwirkung auf einmal zu spüren bekommen. 
 
 
-## Objektinteraktion
+# Objektinteraktion
 
-# Aufheben & Werfen
+Um ein funktionstüchtiges Spiel zu schaffen, musste ein Interaktion zwischen Spieler und Objekten geschaffen werden.
 
-# (Creation) Gun
+## Aufheben & Werfen
+
+Zum Aufheben nutzten wir einen Raycast, der ermittelt ob ein Objekt eines bestimmten Layers in Reichweite liegt. Ist dies der Fall kann der zeitmanipulierende Spieler den CompanionCube auheben. Der Spieler mit der Portal Gun darf dies nicht machen, weil so die konzeptierten Level ihre Komplexität verlieren würden.
+
+## (Creation) Gun
+
+Konnte zunächst mehrere Objekte, welche in unterschiedlichen Layern liegen, produzieren. Dies war jedoch später nicht mehr nötig, da wir uns auf die Manipulierung der Zeit des Companion Cube konzentrierten. Deshalb ist es jetzt nur noch eine Pistole, die Projektile verschießt, um auf im Freeze-Zustand befindliche Objekte einzuwirken.
 
 
 # Level
@@ -35,8 +41,6 @@ Die Umsetzung der Level bedurfte kleinerer und größerer Anpassung. Im Rahmen d
 ## Leveldesign
 
 Zum Leveldesign nutzten wir einige, im Asset Store verfügbare, Assets. Wasser und Lava bilden dabei Flächen ab, die vermieden werden sollten, betreten zu werden. Die Wände erhielten einen Naturstein-Look. Ebenso, das Zielfeld und der Companion Cube sowie weitere Plattformen und Trennwände. Dabei erfolgten Anpassungen an den genutzten Materialien, je nach Notwendigkeit.  
-
-
 
 
 ## Äußere Umstände

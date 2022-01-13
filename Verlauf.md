@@ -6,10 +6,18 @@ Für die Zeitmanipulation war ein komplexes Framework nötig. Dieses umfasste me
 
 ## Rewind
 
-Beinhaltet die Hauptfunktionaltiät. Rewind bezeichnet dabei den rückwärtigen Ablauf der Zustände der letzten Minute. Bei diesem Feature bereitet das Networking einige Probleme, da trotz Vorhandensein aller nötigen Komponenten von Photon, der Rewind nicht zufriedenstellend für beide Player sichtbar war. Durch einen RPC, der nochmals alle nötigen Infos des Rigidbodys beinhaltete konnte das Problem gelöst werden. Das Nachvollziehen und die Ermittlung der resultieren Lösung hat dabei etwas Zeit in Anspruch genommen.
+Beinhaltet die Hauptfunktionaltiät. Rewind bezeichnet dabei den rückwärtigen Ablauf der Zustände der letzten Minute. Bei diesem Feature bereitet das Networking einige Probleme, da trotz Vorhandensein aller nötigen Komponenten von Photon, der Rewind nicht zufriedenstellend für beide Player sichtbar war. Durch einen RPC, der nochmals alle nötigen Infos des Rigidbodys beinhaltete konnte das Problem gelöst werden. Das Nachvollziehen des Problems und die Ermittlung der resultieren Lösung hat dabei etwas Zeit in Anspruch genommen.
 
 ## Freeze
 
+Das Objekt wird im derzeit bestehenden Zustand angehalten, unabhängig ob es sich in der Luft befindet oder am Boden liegt. Alle Krafteinwirkung auf das eingefrorene Objekt werden gesichert und aufsummiert (nach dem Vorbild von Legend of Zelda). Nach Aufhebung des eingesetzten Freeze beeinflusst die eingewirkte Kraft das Objekt so, als hätte es die ganze Einwirkung auf einmal zu spüren bekommen. 
+
+
+## Objektinteraktion
+
+# Aufheben & Werfen
+
+# (Creation) Gun
 
 
 # Level
@@ -29,5 +37,8 @@ Die Umsetzung der Level bedurfte kleinerer und größerer Anpassung. Im Rahmen d
 Zum Leveldesign nutzten wir einige, im Asset Store verfügbare, Assets. Wasser und Lava bilden dabei Flächen ab, die vermieden werden sollten, betreten zu werden. Die Wände erhielten einen Naturstein-Look. Ebenso, das Zielfeld und der Companion Cube sowie weitere Plattformen und Trennwände. Dabei erfolgten Anpassungen an den genutzten Materialien, je nach Notwendigkeit.  
 
 
+
+
 ## Äußere Umstände
 
+Die anhaltende Corona Pandemie und weitere private Umstände (in Gesprächen oder Mails erläutert) erschwerten zum Teil den Fortschritt an dem Projekt,

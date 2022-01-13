@@ -42,6 +42,7 @@ Die Umsetzung der Level bedurfte kleinerer und größerer Anpassung. Im Rahmen d
 
 Zum Leveldesign nutzten wir einige, im Asset Store verfügbare, Assets. Wasser und Lava bilden dabei Flächen ab, die vermieden werden sollten, betreten zu werden. Die Wände erhielten einen Naturstein-Look. Ebenso, das Zielfeld und der Companion Cube sowie weitere Plattformen und Trennwände. Dabei erfolgten Anpassungen an den genutzten Materialien, je nach Notwendigkeit.  
 
+## Beleuchtung
 
 ## Äußere Umstände
 

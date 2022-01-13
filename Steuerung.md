@@ -19,18 +19,20 @@ rechte Maustaste | orangenes Portal platzieren
 
 Taste | Aktion
 ------|-------
-1 | Create Cube
-2 | Create Sphere
+1 | schießen 
+
+#
+Taste | Aktion
+------|-------
+Enter | Companion Cube aufheben 
+BackSpace | Companion Cube werfen
 
 # Zeitmanipulation
 
 Taste | Aktion
 ------|-------
-Q | Rewind Player
-W | End Player Rewind
 Mouse Left + E | Rewind Selected Object
-Mouse Right + E | Rewind all objects within layer of selected Object
-Mouse Middle + E | Rewind all objects
 R | Freeze Rewind
 T | End Object Rewind
 Tab | Unselect Objects
+? | Rewind zustandslos beenden

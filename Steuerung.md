@@ -31,8 +31,9 @@ BackSpace | Companion Cube werfen
 
 Taste | Aktion
 ------|-------
-Mouse Left + E | Rewind Selected Object
-R | Freeze Rewind
-T | End Object Rewind
-Tab | Unselect Objects
+Mouse Left | Fokussierung Objekt
+E | Rewind 
+R | Freeze
+T | Rewind beenden
+Tab | Fokussierung Objekt beenden
 ? | Rewind zustandslos beenden

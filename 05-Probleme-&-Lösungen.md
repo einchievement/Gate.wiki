@@ -12,4 +12,4 @@ Lock Cursor: https://docs.unity3d.com/ScriptReference/Cursor-lockState.html
 
 PUN 2 - Raise Events: https://doc.photonengine.com/en-us/pun/v2/gameplay/rpcsandraiseevent
 
-Order of execution for event functions - https://docs.unity3d.com/Manual/ExecutionOrder.html
+Order of execution for event functions: https://docs.unity3d.com/Manual/ExecutionOrder.html

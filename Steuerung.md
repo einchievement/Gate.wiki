@@ -21,7 +21,8 @@ Taste | Aktion
 ------|-------
 1 | schießen 
 
-#
+# Objektinteraktion
+
 Taste | Aktion
 ------|-------
 Enter | Companion Cube aufheben 

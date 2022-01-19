@@ -14,10 +14,10 @@ PUN - https://assetstore.unity.com/packages/tools/network/pun-2-free-119922
 
 Robot Kyle - aus dem PUN Demo Content
 
-# Animation
+# Animationen
 
 Idle Right Strafe Walk & Idle Left Strafe Walk - als einzelne Animationen von Mixamo (orig. Namen: Right Strafe Walk, Left Strafe Walk)
 
 right strafe walking & left strafe walking - aus dem Locomotion Pack von Mixamo
 
-Humanoid Idle & Humanoid Walk - aus dem PUN Demo Content
+Humanoid Idle, Humanoid Walk & Humanoid Fall - aus dem PUN Demo Content

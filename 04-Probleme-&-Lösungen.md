@@ -15,3 +15,5 @@ PUN 2 - Raise Events: https://doc.photonengine.com/en-us/pun/v2/gameplay/rpcsand
 Order of execution for event functions: https://docs.unity3d.com/Manual/ExecutionOrder.html
 
 Cancel Collision: https://answers.unity.com/questions/55711/cancel-a-collision.html
+
+PhotonView Class Reference: https://doc-api.photonengine.com/en/pun/v2/class_photon_1_1_pun_1_1_photon_view.html#aa7a3e6aed53cfde744769aeb960188e3

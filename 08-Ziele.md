@@ -17,7 +17,7 @@
 # Could Have
 
 - Hub wo die Spieler ihre Fähigkeit auswählen, bevor sie in ein Level gehen
-- Character Animation
+- Character Animation (✔)
 - Bewegende Objekte, die der Spieler innerhalb des Levels zur Fortbewegung nutzen kann, um das Level Ziel zu erreichen ✔
 - Spielstand sichern
 - Split Screen Ansicht

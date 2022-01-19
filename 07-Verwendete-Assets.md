@@ -9,3 +9,15 @@ Natursteinoptik (modifiziert) - https://assetstore.unity.com/packages/2d/texture
 # Networking
 
 PUN - https://assetstore.unity.com/packages/tools/network/pun-2-free-119922
+
+# Player Character
+
+Robot Kyle - aus dem PUN Demo Content
+
+# Animation
+
+Idle Right Strafe Walk & Idle Left Strafe Walk - als einzelne Animationen von Mixamo (orig. Namen: Right Strafe Walk, Left Strafe Walk)
+
+right strafe walking & left strafe walking - aus dem Locomotion Pack von Mixamo
+
+Humanoid Idle & Humanoid Walk - aus dem PUN Demo Content

@@ -15,6 +15,10 @@ Beinhaltet die Hauptfunktionaltiät. Rewind bezeichnet dabei den rückwärtigen 
 Das Objekt wird im derzeit bestehenden Zustand angehalten, unabhängig ob es sich in der Luft befindet oder am Boden liegt. Alle Krafteinwirkung auf das eingefrorene Objekt werden gesichert und aufsummiert (nach dem Vorbild von Legend of Zelda). Nach Aufhebung des eingesetzten Freeze beeinflusst die eingewirkte Kraft das Objekt so, als hätte es die ganze Einwirkung auf einmal zu spüren bekommen. 
 
 
+# Bewegende Plattforme
+
+# Nächstes Level
+
 # Objektinteraktion
 
 Um ein funktionstüchtiges Spiel zu schaffen, musste ein Interaktion zwischen Spieler und Objekten geschaffen werden.

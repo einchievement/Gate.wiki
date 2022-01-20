@@ -28,11 +28,12 @@ Zum Aufheben nutzten wir einen Raycast, der ermittelt ob ein Objekt eines bestim
 Konnte zunächst mehrere Objekte, welche in unterschiedlichen Layern liegen, produzieren. Dies war jedoch später nicht mehr nötig, da wir uns auf die Manipulierung der Zeit des Companion Cube konzentrierten. Deshalb ist es jetzt nur noch eine Pistole, die Projektile verschießt, um auf im Freeze-Zustand befindliche Objekte einzuwirken.
 
 
+# Player Hub
+
 # Level
 
 Der Aufbau der Level erfolgte in drei Schritten. Zunächst mussten wir uns überlegen, wie wir das Level überhaupt aufbauen wollen. Im Anschluss erfolgte die Umsetzung und dann passten wir noch das Aussehen an.
 
-# Player Hub
 
 ## Ideenfindung
 

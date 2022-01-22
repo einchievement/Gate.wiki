@@ -4,12 +4,26 @@ Der Aufbau der Level erfolgte so, dass Funktionen wie die Zeitmanipulation und d
 
 # Level 1 - Konzept
 
-![]()
+Seitenansicht:
+
+<p align="center">
+<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/lvl-1-concept-side-view.jpg" width="800" alt="Level 1 side view"/>
+</p>
+
+Vogelperspektive:
+
+<p align="center">
+<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/lvl-1-concept-top-down.jpg" width="800" alt="Level 1 top view"/>
+</p>
 
 # Level 2 - Konzept
 
+<p align="center">
+<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/lvl-2-concept.png" width="800" alt="Level 2"/>
+</p>
 
 # Level 3 - Konzept
 
-
-# Level 4 coming soon???
+<p align="center">
+<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/lvl-3-concept.png" width="800" alt="Level 3"/>
+</p>

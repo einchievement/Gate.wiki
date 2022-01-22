@@ -53,6 +53,8 @@ Zum Leveldesign nutzten wir einige, im Asset Store verfügbare, Assets. Wasser u
 
 ## Beleuchtung
 
+Bei der Beleuchtung haben wir unterschiedliche Positionen des Directional Lights ausprobiert. Allerdings waren dabei immer einige Wände dunkel, da sie nicht richtig beleuchtet wurden. Daraufhin haben wir versucht zwei Directional Lights einzusetzen, die sich gegenüber lagen und in entgegengesetzte Richtungen leuchteten. Dadurch wurden die Wände zwar etwas heller, blieben aber teilweise trotzdem noch zu dunkel. Auch andere Lichtquellen, wie das Point Light, haben wir ausprobiert, wobei sich das Ergebnis nicht verbesserte. Anschließend haben wir uns die Lightning Einstellungen nochmal genauer angeschaut. Im Tab Environment haben wir dann Unter Environment Light die Source auf Color gestellt und die Ambient Color dann auf weiß (255,255,255) gewechselt. Das hat die Level dann so gut ausgeleuchtet, dass alle anderen Lichtquellen entfernt werden konnten.
+
 ## Äußere Umstände
 
 Die anhaltende Corona Pandemie und weitere private Umstände (in Gesprächen oder Mails erläutert) erschwerten zum Teil den Fortschritt an dem Projekt,

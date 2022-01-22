@@ -36,5 +36,5 @@ Mouse Left | Fokussierung Objekt
 E | Rewind 
 R | Freeze
 T | Rewind beenden
+Z | gespeicherte Zustände des Objektes entfernen
 Tab | Fokussierung Objekt beenden
-? | Rewind zustandslos beenden

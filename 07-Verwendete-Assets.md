@@ -16,7 +16,7 @@ PUN - https://assetstore.unity.com/packages/tools/network/pun-2-free-119922
 
 # Player Character
 
-Robot Kyle - aus dem PUN Demo Content
+Robot Kyle & dessen Material - aus dem PUN Demo Content
 
 # Animationen
 

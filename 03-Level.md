@@ -21,7 +21,7 @@ Vogelperspektive:
 ## Unity
 
 <p align="center">
-<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/Level_1_Unity.jpg" width="800" alt="Level 1 top view"/>
+<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/Level_1_Unity.jpg" width="800" alt="Level 1 in Unity"/>
 </p>
 
 # Level 2
@@ -35,7 +35,7 @@ Vogelperspektive:
 ## Unity
 
 <p align="center">
-<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/Level_2_Unity.jpg" width="800" alt="Level 1 top view"/>
+<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/Level_2_Unity.jpg" width="800" alt="Level 2 in Unity"/>
 </p>
 
 # Level 3
@@ -49,11 +49,13 @@ Vogelperspektive:
 ## Unity
 
 <p align="center">
-<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/Level_3_Unity.jpg" width="800" alt="Level 1 top view"/>
+<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/Level_3_Unity.jpg" width="800" alt="Level 3 in Unity"/>
 </p>
 
 # Lobby - Unity
 
+In diesem Level können sich die Spieler entscheiden, wer welche Fähigkeit nimmt.
+
 <p align="center">
-<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/Level_Choice_Unity.jpg" width="800" alt="Level 1 top view"/>
+<img src="https://github.com/einchieved/Gate/blob/master/Wiki-Images/Level_Choice_Unity.jpg" width="800" alt="Lobby in Unity"/>
 </p>

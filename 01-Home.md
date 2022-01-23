@@ -6,8 +6,10 @@ In der rechten Sidebar können sie die unterschiedlichen Seiten ansteuern
 
 Team Gate
 
-Video 1: https://youtu.be/xsXyuEzq3yQ
+Video Präsentation 1: https://youtu.be/xsXyuEzq3yQ
 
-Video 2: https://youtu.be/haoX37jewHA
+Video Präsentation 2: https://youtu.be/haoX37jewHA
 
-Video 3: https://youtu.be/zTWh_mOcJw0
+Video Präsentation 3: https://youtu.be/zTWh_mOcJw0
+
+Gameplay Video: https://youtu.be/XwoEPdLxvNY

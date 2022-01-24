@@ -1,3 +1,9 @@
+Im Verlauf wird ersichtlich, welche Probleme wir bei der Bearbeitung des Projektes hatten und in welcher Art un Weise wir diese dann gelöst haben.
+
+
+# Networking
+Die Einrichtung von PUN zur Bereitstellung der Netzwerkfunktionalität konnte nach Begutachtung der Dokumentation zunächst unproblematisch umgesetzt werden. Die Probleme ergaben sich erst später beim Einbringen der zunächst lokal funktionstüchtigen Codefragmente in den Netzwerkkontext. Welche Probleme jeweils aufgetreten sind beschreiben wir in den entsprechenden Punkten.
+
 # Portale
 
 Die Portale waren das aufwendigste Feature in unserem Projekt, da sie stetig erweitert und verbessert wurden. Am Anfang haben die Portale nur das Transform des Spielers geändert, wenn dieser das Portal betreten hat. Außerdem wurde die Portale zuerst im Singleplayer implementiert.<br>
@@ -13,7 +19,7 @@ Die Verwendung des Kyle Robot Avatars war beim Import der Animation nicht mögli
 
 # Zeitmanipulation
 
-Für die Zeitmanipulation war ein komplexes Framework nötig. Dieses umfasste mehrer Aufgaben. Zunächst war es nötig Objekte zu erkennen. Dabei bauten wir eine Variation unterschiedlicher Objekte, um die Manipulierung auch auf Objekte innerhalb einzelner Layer durchzuführen. Dieses Feature ging zunächst auch auf die Flyer anzuwenden (wie in der erstes Präsentation gezeigt), aufgrund fehlender Verwendungszwecke, haben wir dies später aber nicht genutzt (auskommentiert). Zur Erkennung von Objekten einer speziellen Art nutzten wird dann mehrer Möglichkeiten. Dieses Feature umfasste das Erkennen einzelner Objekte, einer Gruppe von Objekte oder aller Objekte. Durch einen Tastendruck nahm man dann die Objekte wieder aus dem Fokus.
+Für die Zeitmanipulation war ein komplexes Framework nötig. Dieses umfasste mehrer Aufgaben. Zunächst war es nötig Objekte zu erkennen. Dabei bauten wir eine Variation unterschiedlicher Objekte, um die Manipulierung auch auf Objekte innerhalb einzelner Layer durchzuführen. Dieses Feature ging zunächst auch auf die Player anzuwenden (wie in der erstes Präsentation gezeigt), aufgrund fehlender Verwendungszwecke, haben wir dies später aber nicht genutzt (auskommentiert). Zur Erkennung von Objekten einer speziellen Art nutzten wird dann mehrer Möglichkeiten. Dieses Feature umfasste das Erkennen einzelner Objekte, einer Gruppe von Objekte oder aller Objekte. Durch einen Tastendruck nahm man dann die Objekte wieder aus dem Fokus.
 
 ## Rewind
 
@@ -24,12 +30,14 @@ Beinhaltet die Hauptfunktionaltiät. Rewind bezeichnet dabei den rückwärtigen 
 Das Objekt wird im derzeit bestehenden Zustand angehalten, unabhängig ob es sich in der Luft befindet oder am Boden liegt. Alle Krafteinwirkung auf das eingefrorene Objekt werden gesichert und aufsummiert (nach dem Vorbild von Legend of Zelda). Nach Aufhebung des eingesetzten Freeze beeinflusst die eingewirkte Kraft das Objekt so, als hätte es die ganze Einwirkung auf einmal zu spüren bekommen. 
 
 # Bewegende Plattformen
+Für die bewegenden Plattformen mussten mehrer entsprechende Animator-Komponenten erstellt werden, die sich um die gleichmäßigeBewgung kümmerten. Zur Synchronisierung über das Netzwerk erhielten die sich bewegende Plattformen ein Skript, dass diese zum gleichen Zeitpunkt starten ließ. In dieser Art und Weise fielen die Player nicht mehr in Ansicht des anderen Mitspielers herunter. Ein anderes Problem, was sich ergeben hatte, war das ein Spieler der sich auf eine Plattform stellt herunterfiel, sobald sich diese weiterbewegte. Indem man nun den Player als Child-Objekt wurde die Verschiebung des Parent Objektes ebenso auf den Player angewandt. Der Spieler war nun an der Plattform befestigt
 
 # Nächstes Level
+Beim Erfolgreichen Durchspielen eines Levels war es nun nötig das nächste Level zu laden. Dafür fügten wir dem Objekt, auf dem der Companion Cube landen musste ein Skript hinzu, das sich darum kümmerte, dass das nächste Level geladen werden konnte und unnötige Objekte für alle Spieler im Netzwerk zerstört wurden. Die falsche Positionierung der Player konnte durch leeres GameObjekt welches die Spawn-Position widerspiegelte leicht behoben werden.
 
 # Objektinteraktion
 
-Um ein funktionstüchtiges Spiel zu schaffen, musste ein Interaktion zwischen Spieler und Objekten geschaffen werden.
+Um ein funktionstüchtiges Spiel zu schaffen, musste ein Interaktion zwischen Spieler und Objekten geschaffen werden. Aufgrunddessen entwickelten wir das nötige Zusammenspiel von Playern und Objekten.
 
 ## Aufheben & Werfen
 
@@ -40,16 +48,13 @@ Zum Aufheben nutzten wir einen Raycast, der ermittelt ob ein Objekt eines bestim
 Konnte zunächst mehrere Objekte, welche in unterschiedlichen Layern liegen, produzieren. Dies war jedoch später nicht mehr nötig, da wir uns auf die Manipulierung der Zeit des Companion Cube konzentrierten. Deshalb ist es jetzt nur noch eine Pistole, die Projektile verschießt, um auf im Freeze-Zustand befindliche Objekte einzuwirken.
 
 
-# Player Hub
-
 # Level
 
 Der Aufbau der Level erfolgte in drei Schritten. Zunächst mussten wir uns überlegen, wie wir das Level überhaupt aufbauen wollen. Im Anschluss erfolgte die Umsetzung und dann passten wir noch das Aussehen an.
 
-
 ## Ideenfindung
 
-Beim Finden neuer Ideen, mussten wir auf eine sinnvolle Umsetzung achten. Es sollten keine einfachen Lösungen geben, die das Level weniger komplex machen sollten. Gleichzeitig mussten beide Player involviert werden, indem die Kräfte der einzelnen Spieler sinnvoll genutzt wurden. 
+Beim Finden neuer Ideen, mussten wir auf eine sinnvolle Umsetzung achten. Es sollten keine einfachen Lösungen geben, die das Level weniger komplex machen sollten. Gleichzeitig mussten beide Player involviert werden, indem die Kräfte der einzelnen Spieler sinnvoll genutzt wurden. Deshalb entschieden wir uns frühzeitig jeden Spieler im Coop-Modus eine der beiden zur Verfügung stehenden Fähigkeiten zu geben. Somit konnte ein Spieler die Zeit manipulieren, der andere Spiele erhielt die Fähigkeit Portale zu setzen.
 
 ## Levelumsetzung
 
@@ -57,12 +62,18 @@ Die Umsetzung der Level bedurfte kleinerer und größerer Anpassung. Im Rahmen d
 
 ## Leveldesign
 
-Zum Leveldesign nutzten wir einige, im Asset Store verfügbare, Assets. Wasser und Lava bilden dabei Flächen ab, die vermieden werden sollten, betreten zu werden. Die Wände erhielten einen Naturstein-Look. Ebenso, das Zielfeld und der Companion Cube sowie weitere Plattformen und Trennwände. Dabei erfolgten Anpassungen an den genutzten Materialien, je nach Notwendigkeit.  
+Zum Leveldesign nutzten wir einige, im Asset Store verfügbare, Assets. Wasser und Lava bilden dabei Flächen ab, die vermieden werden sollten, betreten zu werden. Die Wände erhielten einen Naturstein-Look. Ebenso, das Zielfeld und der Companion Cube sowie weitere Plattformen und Trennwände. Dabei erfolgten Anpassungen an den genutzten Materialien, je nach Notwendigkeit. 
+
+## Player Hub
+Das Player Hub sollte den Zweck der Auswahl einer Fähigkeit erfüllen. Dafür setzten wir zwei Plattformen mit entsprechenden Objekte die sich über den Plattformen an der Wand befanden. Die Objekte haben wir aus dem Asset Store bezogen. Für die Plattformen, die dem Player die Manipulation von Zeit ermöglicht, setzten wir eine Uhr darüber. Im Gegensatz dazu befand sich über der Plattform für die Teleportationsfähigkeit eine Portal Gun. Sobald beide Player eine Ihnen zusagende Plattform betreten hatte kamen sie in das erste Level. Da sie im Playerhub zuvor noch keine Fähigkeiten zugeordnet haben, spawned hier für beide jeweils der Default Player. Nach Auswahl der entsprechenden Fähigkeit wird dann der richtige Player im ersten Level gespawnt. Hierbei gab es zwischenzeitlich ein Problem, dass lediglich ein Player an der richtigen Stelle gespawnt ist und bei dem anderen Player der Default-Player an der falschen Stelle. Der Grund hierführ war eine fehlende Kennzeichnung des entsprechenden zweiten Players, sodass dieser nicht zugeordnet werden konnte
+
 
 ## Beleuchtung
 
-Bei der Beleuchtung haben wir unterschiedliche Positionen des Directional Lights ausprobiert. Allerdings waren dabei immer einige Wände dunkel, da sie nicht richtig beleuchtet wurden. Daraufhin haben wir versucht zwei Directional Lights einzusetzen, die sich gegenüber lagen und in entgegengesetzte Richtungen leuchteten. Dadurch wurden die Wände zwar etwas heller, blieben aber teilweise trotzdem noch zu dunkel. Auch andere Lichtquellen, wie das Point Light, haben wir ausprobiert, wobei sich das Ergebnis nicht verbesserte. Anschließend haben wir uns die Lightning Einstellungen nochmal genauer angeschaut. Im Tab Environment haben wir dann Unter Environment Light die Source auf Color gestellt und die Ambient Color dann auf weiß (255,255,255) gewechselt. Das hat die Level dann so gut ausgeleuchtet, dass alle anderen Lichtquellen entfernt werden konnten.
+Bei der Beleuchtung haben wir unterschiedliche Positionen des Directional Lights ausprobiert. Allerdings waren dabei immer einige Wände zu dunkel, da sie nicht richtig beleuchtet wurden. Daraufhin haben wir versucht zwei Directional Lights einzusetzen, die sich gegenüber lagen und in entgegengesetzte Richtungen leuchteten. Dadurch wurden die Wände zwar etwas heller, blieben aber teilweise trotzdem noch zu dunkel. Auch andere Lichtquellen, wie das Point Light, haben wir ausprobiert, wobei sich das Ergebnis nicht verbesserte. Anschließend haben wir uns die Lightning Einstellungen nochmal genauer angeschaut. Im Tab Environment haben wir dann Unter Environment Light die Source auf Color gestellt und die Ambient Color dann auf weiß (255,255,255) gewechselt. Das hat die Level dann so gut ausgeleuchtet, dass alle anderen Lichtquellen entfernt werden konnten.
+
+
 
 ## Äußere Umstände
 
-Die anhaltende Corona Pandemie und weitere private Umstände (in Gesprächen oder Mails erläutert) erschwerten zum Teil den Fortschritt an dem Projekt,
+Die anhaltende Corona Pandemie und weitere private Umstände (in Gesprächen oder Mails erläutert) erschwerten zum Teil den Fortschritt am Projekt.

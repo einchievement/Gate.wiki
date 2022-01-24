@@ -8,12 +8,12 @@ A | nach links laufen
 D | nach rechts laufen
 Maus | Umgucken
 
-# Portale
+# Objektinteraktion
 
 Taste | Aktion
 ------|-------
-linke Maustaste | blaues Portal platzieren
-rechte Maustaste | orangenes Portal platzieren
+Enter | Companion Cube aufheben 
+Backspace | Companion Cube werfen
 
 # Objektinstanziierung
 
@@ -21,18 +21,18 @@ Taste | Aktion
 ------|-------
 1 | schießen 
 
-# Objektinteraktion
+# Portale
 
 Taste | Aktion
 ------|-------
-Enter | Companion Cube aufheben 
-BackSpace | Companion Cube werfen
+linke Maustaste | blaues Portal platzieren
+rechte Maustaste | orangenes Portal platzieren
 
 # Zeitmanipulation
 
 Taste | Aktion
 ------|-------
-Mouse Left | Fokussierung Objekt
+linke Maustaste | Fokussierung Objekt
 E | Rewind 
 R | Freeze
 T | Rewind beenden

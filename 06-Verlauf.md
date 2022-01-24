@@ -1,5 +1,8 @@
 # Portale
 
+Die Portale waren das aufwendigste Feature in unserem Projekt, da sie stetig erweitert und verbessert wurden. Am Anfang haben die Portale nur das Transform des Spielers geändert, wenn dieser das Portal betreten hat. Außerdem wurde die Portale zuerst im Singleplayer implementiert.<br>
+Danach wurden erhielten die Portale die Funktionalität, dass man durch sie durchschauen kann. Dafür sind wir dann auf die Universal Render Pipeline umgestiegen, damit wir den Shader Graph verwenden konnten. Hierbei sind Probleme mit dem rekursiven Rendern der Portale aufgetreten, die durch das verwenden einer Overlay Camera behoben werden konnten. Die Base Camera, welche als Render Target eine Render Texture hat, stellte die Render Texture dann nur als schwarze Fläche dar. Die Overlay Camera hingegen konnte das auf der Render Texture dargestellte auch wieder abbilden.
+
 # Animation
 
 # Zeitmanipulation
@@ -14,8 +17,7 @@ Beinhaltet die Hauptfunktionaltiät. Rewind bezeichnet dabei den rückwärtigen 
 
 Das Objekt wird im derzeit bestehenden Zustand angehalten, unabhängig ob es sich in der Luft befindet oder am Boden liegt. Alle Krafteinwirkung auf das eingefrorene Objekt werden gesichert und aufsummiert (nach dem Vorbild von Legend of Zelda). Nach Aufhebung des eingesetzten Freeze beeinflusst die eingewirkte Kraft das Objekt so, als hätte es die ganze Einwirkung auf einmal zu spüren bekommen. 
 
-
-# Bewegende Plattforme
+# Bewegende Plattformen
 
 # Nächstes Level
 
